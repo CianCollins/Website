@@ -26,10 +26,15 @@ header {background-color: #0C2F68;}
             color: white;
             font-weight: bold;}
         
-.hero {background-image: url("Images/hero.jpg");
-       background-size: cover;
-       background-position: center;
-       padding: 125px;}
+.herohome {background-image: url("Images/herohome.jpg");
+           background-size: cover;
+           background-position: center;
+           padding: 125px;}
+           
+.herorules {background-image: url("Images/rules_preview.jpg");
+            background-size: cover;
+            background-position: center;
+            padding: 125px;}
        
 .hero_text {background-color: #0C2F68;
            padding: 25px;
@@ -55,39 +60,44 @@ header {background-color: #0C2F68;}
 .mission p {color: black;
             font-size: 20px;}
             
-.rules_preview {background-color: #D7D7D7;
-                color: #0C2F68;
-                text-align: center;
-                padding: 50px;
-                overflow: auto;}
+.section1 {background-color: #D7D7D7;
+           color: #0C2F68;
+           text-align: center;
+           padding: 50px;
+           overflow: auto;}
                 
-.rules_preview p {color: black;
-                  font-size: 20px;}
+.section1 p {color: black;
+             font-size: 20px;}
 
-.rules_preview_image {float: left;
-                      margin-left: 250px;
-                      width: 350px;
-                      border-width: 5px;
-                      border-style: solid;
-                      border-color: #0C2F68;
-                      border-radius: 10px;}
+.section1_image {float: left;
+                 margin-left: 250px;
+                 width: 350px;
+                 border-width: 5px;
+                 border-style: solid;
+                 border-color: #0C2F68;
+                 border-radius: 10px;}
                       
-.learn_preview {background-color: white;
-                color: #0C2F68;
-                text-align: center;
-                padding: 50px;
-                overflow: auto;}
+.section2 {background-color: white;
+           color: #0C2F68;
+           text-align: center;
+           padding: 50px;
+           overflow: auto;}
                 
-.learn_preview p {color: black;
-                  font-size: 20px;}
+.section2 p {color: black;
+             font-size: 20px;}
+             
+.section2 ul {color: black;
+              font-size: 20px;}
+              
+#rules_text {text-align: left;}
 
-.learn_preview_image {float: right;
-                      margin-right: 250px;
-                      width: 350px;
-                      border-width: 5px;
-                      border-style: solid;
-                      border-color: #0C2F68;
-                      border-radius: 10px;}
+.section2_image {float: right;
+                 margin-right: 250px;
+                 width: 350px;
+                 border-width: 5px;
+                 border-style: solid;
+                 border-color: #0C2F68;
+                 border-radius: 10px;}
                       
 .preview_cards {text-align: center;
                 padding: 60px;
