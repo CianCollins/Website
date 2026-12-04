@@ -1,17 +1,21 @@
 /* CSS Document */
+/* All images are screenshots taken on the website: https://en.volleyballworld.com/ */
+
+:root {--blue: #0C2F68;
+       --yellow: #F7D025;}
 
 body {font-family: Arial;
       margin: 0;
       padding: 0;}
 
-header {background-color: #0C2F68;}
+header {background-color: var(--blue);}
 
 .nav {text-align: right;
       padding: 20px;}
 
 .nav a {color: white;
         text-decoration: none;
-        font-size: 16px;
+        font-size: 1em;
         font-weight: bold;
         padding: 20px;}
         
@@ -35,33 +39,45 @@ header {background-color: #0C2F68;}
             background-size: cover;
             background-position: center;
             padding: 125px;}
+            
+.herolearn {background-image: url("Images/learn_preview.jpg");
+            background-size: cover;
+            background-position: center;
+            padding: 125px;}
        
-.hero_text {background-color: #0C2F68;
+.heroequipment {background-image: url("Images/equipment_preview.jpg");
+                background-size: cover;
+                background-position: center;
+                padding: 125px;}
+
+.hero_text {background-color: var(--blue);
            padding: 25px;
            width: 500px;
            border-radius: 25px;
            color: white;}
            
-.explore_button {background-color: #F7D025;
+.explore_button {background-color: var(--yellow);
                  text-align: center;
                  padding: 5px;
                  width: 175px;
                  margin-top: 20px;
                  border-radius: 25px;
-                 color: #0C2F68;
+                 color: var(--blue);
                  text-decoration: none;
                  font-weight: bold;}
                  
-.mission {color: #0C2F68;
+.explore_button a {text-decoration: none;}
+                 
+.mission {color: var(--blue);
           text-align: center;
           padding: 50px;
-	  font-size: 25px;}
+	      font-size: 1.5em;}
           
 .mission p {color: black;
-            font-size: 20px;}
+            font-size: 1.25em;}
             
 .section1 {background-color: #D7D7D7;
-           color: #0C2F68;
+           color: var(--blue);
            text-align: center;
            padding: 50px;
            overflow: auto;}
@@ -74,20 +90,21 @@ header {background-color: #0C2F68;}
                  width: 350px;
                  border-width: 5px;
                  border-style: solid;
-                 border-color: #0C2F68;
+                 border-color: var(--blue);
                  border-radius: 10px;}
                       
 .section2 {background-color: white;
-           color: #0C2F68;
+           color: var(--blue);
            text-align: center;
            padding: 50px;
            overflow: auto;}
                 
 .section2 p {color: black;
-             font-size: 20px;}
+             font-size: 1.25em;}
              
 .section2 ul {color: black;
-              font-size: 20px;}
+              font-size: 1.25em;
+              text-align: left;}
               
 #rules_text {text-align: left;}
 
@@ -96,7 +113,7 @@ header {background-color: #0C2F68;}
                  width: 350px;
                  border-width: 5px;
                  border-style: solid;
-                 border-color: #0C2F68;
+                 border-color: var(--blue);
                  border-radius: 10px;}
                       
 .preview_cards {text-align: center;
@@ -111,23 +128,48 @@ header {background-color: #0C2F68;}
        padding: 50px;
        border-radius: 10px;}
 
-.card h2 {color: #0C2F68;}
+.card h2 {color: var(--blue);}
        
-.card img {
-    width: 250px;
-    height: 250px;
-    border-width: 5px;
-    border-style: solid;
-    border-color: #0C2F68;
-    border-radius: 10px;}
+.card img {width: 250px;
+           height: 250px;
+           border-width: 5px;
+           border-style: solid;
+           border-color: var(--blue);
+           border-radius: 10px;}
     
-footer {background-color: #0C2F68;
+.table1 {width:50%;
+         margin: 0 auto;
+         padding: ;
+         border-collapse: collapse;
+         float: left;}
+
+.table1 td {border: 2px solid var(--blue);
+            padding: 0.25em;}
+
+.table2 {width:25%;
+         margin-left: 15%;
+         border-collapse: collapse;
+         float: left;}
+
+.table2 td {border: 2px solid var(--blue);
+            padding: 10%;
+            font-weight: bold;}
+
+th {border: 2px solid var(--blue);
+    padding: 4x;
+    background: var(--yellow);}
+
+.question {text-align: left;}
+
+footer {background-color: var(--blue);
         color: white;
         text-align: center;
         padding: 25px;}
         
 footer a {text-decoration: none;
-          color: #F7D025;}
+          color: var(--yellow);}
           
-footer h3 {color: #F7D025
-           font weight: bold;}
+footer h3 {color: var(--yellow);
+           font-weight: bold;}
+
+footer h4 {float: right;}
